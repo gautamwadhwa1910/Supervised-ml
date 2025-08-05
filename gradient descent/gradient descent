@@ -1,0 +1,28 @@
+# import math
+# import numpy as np
+# import matplotlib.pyplot as plt
+# import os
+# print("Current Working Directory:", os.getcwd())  # Prints the working directory
+# print("Files in Directory:", os.listdir())  # Lists all files in the folder
+
+# plt.style.use(r"C:\Users\gauta\OneDrive\venv python\supervised ml\gradient descent\deeplearning.mplstyle")
+# from lab_utils_uni import plt_house_x,plt_contour_wgrad,plt_divergence,plt_gradients
+# import math,copy
+# import os
+# import matplotlib.pyplot as plt
+# import numpy as np
+# from lab_utils_uni import plt_house_x,plt_contour_wgrad,plt_divergence,plt_gradients
+
+
+# # Ensure working directory is correct
+
+
+# plt.style.use(r"C:\Users\gauta\OneDrive\venv python\supervised ml\gradient descent\deeplearning.mplstyle")
+import os
+import math, copy
+import numpy as np
+from lab_utils_uni import plt_house_x, plt_contour_wgrad, plt_divergence, plt_gradients
+import matplotlib.pyplot as plt
+
+# plt.style.use(r"C:\\Users\\gauta\\OneDrive\\venv python\\supervised ml\\gradient descent\\deeplearning.mplstyle")
+plt.style.use('./deeplearning.mplstyle')
